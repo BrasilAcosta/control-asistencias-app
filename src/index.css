@@ -1,0 +1,117 @@
+:root {
+  /* Dark Mode Palette */
+  --primary-color: #bb86fc;
+  /* Purple - Standard Dark Mode Primary */
+  --primary-variant: #3700b3;
+  --secondary-color: #03dac6;
+  /* Teal - Secondary */
+  --bg-color: #121212;
+  /* Very Dark Grey Background */
+  --surface-color: #1e1e1e;
+  /* Slightly Lighter Grey for Cards/Sidebar */
+  --error-color: #cf6679;
+  --text-color: #e0e0e0;
+  /* Off-white Text */
+  --text-secondary: #a0a0a0;
+  /* Grey Text */
+  --border-color: #333333;
+  /* Dark Border */
+  --input-bg: #2c2c2c;
+
+  /* Attendance Status Colors (Adjusted for Dark Mode visibility) */
+  --status-a: #66bb6a;
+  /* Lighter Green */
+  --status-f: #ef5350;
+  /* Lighter Red */
+  --status-r: #ffca28;
+  /* Lighter Amber */
+  --status-c: #42a5f5;
+  /* Lighter Blue */
+  --status-j: #ffa726;
+  /* Lighter Orange */
+  --status-p: #ab47bc;
+  /* Lighter Purple */
+
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: var(--text-color);
+  background-color: var(--bg-color);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  /* display: flex; */
+  /* Removed to prevent centering/collapse issues */
+  /* place-items: center; */
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+#root {
+  width: 100%;
+  /* max-width: 1280px; */
+  /* Let it span full width if needed */
+  margin: 0 auto;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  /* Ensure proper stacking if needed, though App provides flex-row */
+}
+
+/* Utilities */
+.btn {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--surface-color);
+  color: var(--text-color);
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+
+.btn:hover {
+  border-color: var(--primary-color);
+}
+
+.btn:focus,
+.btn:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+/* Sidebar Button Style override */
+.btn-sidebar:hover {
+  background-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+/* Scrollbar Styles */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-color);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
